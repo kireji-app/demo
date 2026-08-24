@@ -1,6 +1,6 @@
 {
  "name": "MinosTrophies",
- "extends": "mix",
+ "extends": "mix.~",
  "actions": {
   "modal-view": [
    "POINTER_EVENT",

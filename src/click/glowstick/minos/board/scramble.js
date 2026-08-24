@@ -1,1 +1,0 @@
-MinosBoard.setRID(RID.random(MinosBoard.cardinality))

@@ -1,10 +1,14 @@
 const duration = OrbitalSoundtrack.beatLength * BEATS
 const endTime = START_TIME + duration + 0.28
+const volume = 0.65
+const attack = 0.01
+const release = 0.2
+const sustain = 0.02
 
 const envelope = Sound.context.createGain()
 envelope.gain.setValueAtTime(0, START_TIME)
-envelope.gain.linearRampToValueAtTime(0.52, START_TIME + 0.03)
-envelope.gain.setValueAtTime(0.52, START_TIME + duration - 0.2)
+envelope.gain.linearRampToValueAtTime(volume, START_TIME + attack)
+envelope.gain.linearRampToValueAtTime(sustain, START_TIME + duration - release)
 envelope.gain.linearRampToValueAtTime(0, endTime)
 envelope.connect(OrbitalSoundtrack.dryBus)
 
@@ -15,8 +19,19 @@ lowPassFilter.Q.value = 0.6
 lowPassFilter.connect(envelope)
 
 const oscillator = Sound.context.createOscillator()
-oscillator.type = 'sine'
+oscillator.type = 'sawtooth'
 oscillator.frequency.value = Sound.toneToFrequency(TONE)
 oscillator.connect(lowPassFilter)
 oscillator.start(START_TIME)
 oscillator.stop(endTime + 0.05)
+
+// Track and manage node.
+OrbitalSoundtrack.activeNodes.add(oscillator)
+oscillator.onended = () => {
+ oscillator.onended = null
+ OrbitalSoundtrack.activeNodes.delete(oscillator)
+ try { oscillator.stop() } catch { }
+ oscillator.disconnect()
+ lowPassFilter.disconnect()
+ envelope.disconnect()
+}

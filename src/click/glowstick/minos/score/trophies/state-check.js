@@ -26,7 +26,7 @@ if (newTrophies.size || newMetaTrophies.size) {
  📝 ${trophy.description}
  💰 ${trophy.reward} points
 `)
-  MinosScore.points.earn(trophy.reward)
+  MinosScore.points.incrementRID(BigInt(trophy.reward))
  }
  Q("#trophies").innerHTML = MinosTrophies["part.html"]
 }

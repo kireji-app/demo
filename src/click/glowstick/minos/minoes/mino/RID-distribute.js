@@ -1,2 +1,2 @@
-thisMinosMino.updateRID(NEW_RID)
+thisMinosMino.updateRID(RID_IN)
 thisMinosMino.recompute()

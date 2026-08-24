@@ -1,4 +1,4 @@
 {
  "name": "MinosMinoes",
- "extends": "mix"
+ "extends": "mix.~"
 }

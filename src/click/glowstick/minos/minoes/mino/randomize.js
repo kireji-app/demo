@@ -13,4 +13,4 @@ while (newMinoID === thisMinosMino.rid) {
  newMinoID = RID.random(range.cardinality) + range.offset
 }
 
-thisMinosMino.setRID(newMinoID)
+thisMinosMino.rid = newMinoID

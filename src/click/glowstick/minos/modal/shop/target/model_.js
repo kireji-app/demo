@@ -1,1 +1,0 @@
-return `mino${MinosShopTarget.rid}`

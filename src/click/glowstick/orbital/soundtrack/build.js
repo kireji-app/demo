@@ -1,7 +1,4 @@
 define(OrbitalSoundtrack, {
- cardinality: {
-  value: 120n * 16n
- },
  reverbIn: {
   value: null,
   writable: true
@@ -23,12 +20,29 @@ define(OrbitalSoundtrack, {
    return 60 / this.manifest.bpm
   }
  },
- timer: {
+ ambienceGain: {
   value: null,
   writable: true
  },
- lfo: {
+ pingGain: {
   value: null,
   writable: true
- }
+ },
+ subRumbleEnvelopeA: {
+  value: null,
+  writable: true
+ },
+ subRumbleEnvelopeB: {
+  value: null,
+  writable: true
+ },
+ timeouts: {
+  value: new Set()
+ },
+ intervals: {
+  value: new Set()
+ },
+ activeNodes: {
+  value: new Set()
+ },
 })

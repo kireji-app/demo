@@ -87,12 +87,9 @@ GlowstickWorld.triIndex = triIndex
 const triData = GlowstickWorld.triTable[triIndex]
 const row = triData.rows[Math.floor(point.z) - triData.zRange.min]
 const newRID = triData.offset + row.offset + BigInt(Math.floor(point.x) - row.xyRange.min.x)
-if (newRID !== GlowstickWorld.rid) {
 
- GlowstickWorld.setRID(newRID, false, true)
-} else {
- GlowstickWorld.updateView()
-}
+if (!GlowstickWorld.ensureRID(newRID, true))
+ GlowstickWorld.updateView() // If RID didn't change, update view manually.
 
 // When edge sliding, turn the GlowstickUser toward the direction of travel instead of the direction of force.
 // TODO: if the output vector is not the input vector, smooth it over several frames just like the camera.
@@ -100,5 +97,5 @@ if (newRID !== GlowstickWorld.rid) {
 
 const facingDirectionRID = GlowstickUser.vectorToRID(forceVector)
 
-if (facingDirectionRID !== null && facingDirectionRID !== GlowstickUser.rid)
- GlowstickUser.setRID(facingDirectionRID)
+if (facingDirectionRID !== null)
+ GlowstickUser.ensureRID(facingDirectionRID)

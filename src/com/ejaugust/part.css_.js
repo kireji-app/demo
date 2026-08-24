@@ -367,7 +367,7 @@ body.modern #ejaugust_com .unicode-icon {
  }
 
  body.modern #ejaugust_com #notebook-section {
-  padding: calc(var(--spacing) - 2px) var(--outer-pad);
+  padding: calc(var(--spacing) - 2px) var(--outer-pad) calc(6 * var(--spacing) - 2px) var(--outer-pad);
  }
 
  body.modern #ejaugust_com #notebook-section::before {

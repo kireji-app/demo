@@ -1,15 +1,15 @@
 // Allow undoing of placement using the back button/context+z.
-setUndoPoint()
+addUndoPoint()
 
 // Place this mino on the board.
-if (thisMinosMino.primitive === MinosGame.primitives.radialBomb) {
- MinosGame.bomb.setRID(MinosGame.bomb.offsets.get(MinosGame.bomb.radial) + BigInt(POINT.y * MinosGame.board.width + POINT.x))
-} else if (thisMinosMino.primitive === MinosGame.primitives.crosshairBomb) {
- MinosGame.bomb.setRID(MinosGame.bomb.offsets.get(MinosGame.bomb.crosshair) + BigInt(POINT.y * MinosGame.board.width + POINT.x))
-} else {
- MinosGame.board.setRID(thisMinosMino.tiles.reduce(
+if (thisMinosMino.primitive === MinosGame.primitives.radialBomb)
+ MinosBombLayer.setArm(MinosBombLayerRadialBomb, BigInt(POINT.y * MinosGame.board.width + POINT.x))
+else if (thisMinosMino.primitive === MinosGame.primitives.crosshairBomb)
+ MinosBombLayer.setArm(MinosBombLayerCrosshairBomb, BigInt(POINT.y * MinosGame.board.width + POINT.x))
+else {
+ MinosGame.board.rid = thisMinosMino.tiles.reduce(
   (rid, { x, y }) => rid |= 1n << BigInt(((POINT.y + y) * MinosGame.board.width) + POINT.x + x),
-  MinosGame.board.rid))
+  MinosGame.board.rid)
 
  // Update the placeability of all minoes but this one.
  for (const mino of MinosGame.minoes)
@@ -24,7 +24,7 @@ thisMinosMino.randomize()
 Q("title-bar").focus()
 
 // Increment the move count (needed for determining certain achievements).
-MinosGame.score.moves.count()
+MinosGame.score.moves.incrementRID()
 
 // Update the status of the game.
 MinosGame.checkState()

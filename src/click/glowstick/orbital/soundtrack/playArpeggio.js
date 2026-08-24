@@ -1,6 +1,7 @@
 const duration = OrbitalSoundtrack.beatLength / 2 * 0.78
 const endTime = START_TIME + duration + 0.04
 const velocity = 0.85 + Math.random() * 0.15
+const frequency = Sound.toneToFrequency(TONE)
 
 const envelope = Sound.context.createGain()
 envelope.gain.setValueAtTime(0, START_TIME)
@@ -15,24 +16,37 @@ lowPassFilter.frequency.value = 2100
 lowPassFilter.Q.value = 1.1
 lowPassFilter.connect(envelope)
 
-const frequency = Sound.toneToFrequency(TONE)
-const saw = Sound.context.createOscillator()
-saw.type = 'sawtooth'
-saw.frequency.value = frequency
-saw.connect(lowPassFilter)
-saw.start(START_TIME)
-saw.stop(endTime)
-
-const shim = Sound.context.createOscillator()
-shim.type = 'triangle'
-shim.frequency.value = frequency * 2
-
 const shimGain = Sound.context.createGain()
 shimGain.gain.value = 0.15
-shim.connect(shimGain)
 shimGain.connect(lowPassFilter)
-shim.start(START_TIME)
-shim.stop(endTime)
+
+const sawOscillator = Sound.context.createOscillator()
+sawOscillator.type = 'sawtooth'
+sawOscillator.frequency.value = frequency
+sawOscillator.connect(lowPassFilter)
+sawOscillator.start(START_TIME)
+sawOscillator.stop(endTime)
+
+const shimOscillator = Sound.context.createOscillator()
+shimOscillator.type = 'triangle'
+shimOscillator.frequency.value = frequency * 2
+shimOscillator.connect(shimGain)
+shimOscillator.start(START_TIME)
+shimOscillator.stop(endTime)
 
 envelope.connect(OrbitalSoundtrack.dryBus)
 envelope.connect(OrbitalSoundtrack.reverbIn)
+
+// Track and manage node.
+OrbitalSoundtrack.activeNodes.add(shimOscillator)
+shimOscillator.onended = () => {
+ shimOscillator.onended = null
+ OrbitalSoundtrack.activeNodes.delete(shimOscillator)
+ try { shimOscillator.stop() } catch { }
+ try { sawOscillator.stop() } catch { }
+ shimOscillator.disconnect()
+ sawOscillator.disconnect()
+ lowPassFilter.disconnect()
+ envelope.disconnect()
+ shimGain.disconnect()
+}

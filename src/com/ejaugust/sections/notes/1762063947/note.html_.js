@@ -1,7 +1,7 @@
 return `<p>Try opening the menu in the bottom left and visiting another app in the Kireji ecosystem. Don't worry - everything on <i>this</i> app will remain just as you left it, including your scroll position. Likewise, changes you make in another app will be retained when you navigate back to this one.</p>
 <p>This is not accomplished using any storage API in javascript and you're not uploading your activity to the server. It's all stored in your address bar, in the URL itself.</p>
 <p>The <b>Kireji Web Framework</b> is a reactive framework that unites a collection of apps into a single ecosystem and uses a <b>minimal perfect hash function (MPHF)</b> as its routing system.</p>
-<p>My notebook is part of a larger ecosystem called the <b>Kireji Demo Ecosystem</b>. The cardinality of all of these demo apps together is about ${scientific(_.cardinality, true)}. As an integer, it looks like this:</p>
+<p>My notebook is part of a larger ecosystem called the <b>Kireji Demo Ecosystem</b>. The cardinality of all of these demo apps together is about ${RID.toScientific(_.cardinality, true)}. As an integer, it looks like this:</p>
 <pre>${_.cardinality}</pre>
 <p>That's a lot of states, but don't worry. You don't have to visit them all. Here's the one you're looking at right now, in base 10:</p>
 <pre id=current-state-ecosystem>${_.rid}</pre>

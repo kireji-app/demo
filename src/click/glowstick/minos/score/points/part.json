@@ -1,12 +1,6 @@
 {
  "name": "MinosPoints",
  "actions": {
-  "earn": [
-   "EARNINGS"
-  ],
-  "spend": [
-   "COST"
-  ],
   "modal-view": [
    "POINTER_EVENT",
    "TARGET_ELEMENT"

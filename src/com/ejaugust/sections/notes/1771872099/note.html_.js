@@ -4,13 +4,13 @@ const depthOdd = depthEven + 1
 
 return /* html */`
 <p>From the start, I've envisioned my web framework as one that allows me to see parts its represented as equations. These equations would represent parts as a relationship between their subparts. As it happens, all ecosystem parts extend directly or indirectly from the same base type, meaning that I don't have to typeset an equation for every single part. They can just inherit and override their prototype's markup.</p>
-<p>On top of that, <a ${_.pointAttr()} class=external href="">MathML</a> is now <a ${_.pointAttr()} class=external href="https://caniuse.com/mathml">widely supported</a> across the web! This is a fairly recent development that was two and a half decades in the making (<a ${_.pointAttr()} class=external href="https://www.w3.org/TR/1998/REC-MathML-19980407/">MathML 1.0</a> was recommended by the W3C in 1998). This means that I can typeset these equations without third-party tools.</p>
+<p>On top of that, <a ${_.pointAttr()} class=external href="https://www.w3.org/Math/">MathML</a> is now <a ${_.pointAttr()} class=external href="https://caniuse.com/mathml">widely supported</a> across the web! This is a fairly recent development that was two and a half decades in the making (<a ${_.pointAttr()} class=external href="https://www.w3.org/TR/1998/REC-MathML-19980407/">MathML 1.0</a> was recommended by the W3C in 1998). This means that I can typeset these equations without third-party tools.</p>
 <p>Still, I didn't have a reliable method of looking at the entire cardinality expression of the Demo Ecosystem with various levels of detail... until today. Let's dive in and explore the approach that I used.</p>
 <h2>Method</h2>
 <p>I started by equipping the base part type with a new function. This will be inherited by every part of the ecosystem. You can think of it like this:</p>
 <pre>interface IPart {<br> // ...<br><br> mathML(<br>  DEPTH: number = 0,<br>  EQUATION_TYPE: string = "none",<br>  PARENTHESIZE: boolean = false<br> ): string<br><br> // ...<br>}</pre>
 <p>With default parameters, every part provides a single variable that can represent the cardinality of its state space. When I say <code>part.mathML()</code>, I get the following string as output:</p>
-<pre>${sanitizeAttr(Base.mathML(0, false))}</pre>
+<pre>${HTML.sanitizeAttr(Base.mathML(0, false))}</pre>
 <p>Your browser renders that string like this:</p>
 <p class="math">${Base.mathML(0, false)}</p>
 <p>Every part is represented by a variable that looks more or less the same as this. It's what we get when we don't pass any arguments to <code>part.mathML()</code>. For example, the part that controls which note you're viewing in the notebook is represented by this variable:</p>

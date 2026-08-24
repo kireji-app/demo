@@ -29,22 +29,20 @@ if (MinosBombLayer.arm !== MinosBombLayer.none) setTimeout(() => {
   maskedRID &= ~colMask
  }
 
- MinosBombLayer.setRID(0n)
+ MinosBombLayer.clearRID()
 
  if (maskedRID !== MinosBoard.rid) {
   const cachedActiveTiles = MinosBoard.activeTiles.size
-  if (cachedActiveTiles === 1 && isRadialBomb && MinosScore.trophies.special.overkill.rid !== 1n)
-   MinosScore.trophies.special.overkill.setRID(1n)
-  MinosBoard.setRID(maskedRID)
+  if (cachedActiveTiles === 1 && isRadialBomb)
+   MinosScore.trophies.special.overkill.set()
+  MinosBoard.rid = maskedRID
   const earnings = cachedActiveTiles - MinosBoard.activeTiles.size
   debug(`Earned ${earnings} points!`)
-  MinosPoints.earn(earnings)
+  MinosPoints.incrementRID(BigInt(earnings))
   MinosMinoes.forEach(mino => mino.recompute())
  }
 
- if (!MinosScore.trophies.basic.boom.model)
-  MinosScore.trophies.basic.boom.setRID(1n)
-
+ MinosScore.trophies.basic.boom.set()
  MinosScore.usedBomb.set()
  MinosScore.trophies.checkState()
  MinosGame.checkState()
@@ -74,17 +72,17 @@ else if (MinosBoard.filledRows.size || MinosBoard.filledColumns.size) setTimeout
   multiplier++
  }
 
- if ((MinosBoard.filledRows.size >= 2 || MinosBoard.filledColumns.size >= 2) && !MinosScore.trophies.basic.combo.model)
-  MinosScore.trophies.basic.combo.setRID(1n)
+ if ((MinosBoard.filledRows.size >= 2 || MinosBoard.filledColumns.size >= 2))
+  MinosScore.trophies.basic.combo.fillRID()
 
- if (MinosBoard.filledRows.size >= 1 && MinosBoard.filledColumns.size >= 1 && !MinosScore.trophies.basic.crosshair.model)
-  MinosScore.trophies.basic.crosshair.setRID(1n)
+ if (MinosBoard.filledRows.size >= 1 && MinosBoard.filledColumns.size >= 1)
+  MinosScore.trophies.basic.crosshair.fillRID()
 
- MinosBoard.setRID(maskedRID)
+ MinosBoard.rid = maskedRID
  earnings += cachedActiveTiles - MinosBoard.activeTiles.size
  MinosMinoes.forEach(mino => mino.recompute())
  debug(`Earned ${earnings} * ${multiplier} points!`)
- MinosPoints.earn(earnings * multiplier)
+ MinosPoints.incrementRID(BigInt(earnings * multiplier))
  MinosScore.trophies.checkState()
  MinosGame.checkState()
 }, 1)
@@ -93,11 +91,11 @@ else if (MinosBoard.filledRows.size || MinosBoard.filledColumns.size) setTimeout
 else if (MinosBoard.rid === 0n) setTimeout(() => {
  debug("You won!")
  setTimeout(() => {
-  MinosLevel.increment()
+  MinosLevel.incrementRID()
   debug(`Earned 1000 points!`)
-  MinosPoints.earn(1000)
-  MinosBoard.scramble()
-  MinosMinoes.scramble()
+  MinosPoints.incrementRID(1000n)
+  MinosBoard.scrambleRID()
+  MinosMinoes.scrambleRID()
   if (!MinosScore.usedBomb.model)
    MinosScore.trophies.special.pacifist.set()
   if (MinosScore.moves.rid <= 20n) {
@@ -108,8 +106,8 @@ else if (MinosBoard.rid === 0n) setTimeout(() => {
      MinosScore.trophies.moveLimit[4].set()
    }
   }
-  MinosScore.usedBomb.clear()
-  MinosScore.moves.clear()
+  MinosScore.usedBomb.clearRID()
+  MinosScore.moves.clearRID()
   MinosScore.trophies.checkState()
   MinosGame.checkState()
  }, 1500)
@@ -117,18 +115,17 @@ else if (MinosBoard.rid === 0n) setTimeout(() => {
 
 else {
 
- if (!MinosScore.trophies.special.crowded.model && MinosBoard.activeTiles.size === MinosBoard.width * (MinosBoard.width - 1))
-  MinosScore.trophies.special.crowded.setRID(1n)
+ if (MinosBoard.activeTiles.size === MinosBoard.width * (MinosBoard.width - 1))
+  MinosScore.trophies.special.crowded.fillRID()
 
  // Acknowledge locked board.
  if (![...MinosMinoes].some(mino => mino.allowedTiles.size > 0)) setTimeout(() => {
   setTimeout(() => {
-   if (!MinosScore.trophies.basic.lock.isEarned)
-    MinosScore.trophies.basic.lock.setRID(1n)
-   MinosBoard.scramble()
-   MinosMinoes.scramble()
-   MinosScore.usedBomb.clear()
-   MinosScore.moves.clear()
+   MinosScore.trophies.basic.lock.fillRID()
+   MinosBoard.scrambleRID()
+   MinosMinoes.scrambleRID()
+   MinosScore.usedBomb.clearRID()
+   MinosScore.moves.clearRID()
    MinosScore.trophies.checkState()
    MinosGame.checkState()
   }, 1500)

@@ -9,19 +9,18 @@ declare interface IMinosGameBoard
   * 
   * The client pixel information of the board. */
  readonly clientSize: IMinosGameBoardClientSize
- readonly scramble(): void
 
  // Properties.
  /** An array of coordinate objects relating each tile index to its coordinates. */
- readonly allTiles: IVector2[]
+ readonly allTiles: Vector2[]
  /** The total number of tiles on the game board. */
  readonly tileCount: number
  /** The set of active tile indices. */
- readonly activeTiles: Set<IVector2>
+ readonly activeTiles: Set<Vector2>
  /** *Client only*
   * 
   * The set of tile indices already rendered on the screen. */
- readonly viewedTiles: Set<IVector2>
+ readonly viewedTiles: Set<Vector2>
  readonly filledColumns: Set<number>
  readonly filledRows: Set<number>
  /** The board's HTML element. */

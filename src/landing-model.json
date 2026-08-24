@@ -46,7 +46,7 @@
       "part.abstract.parts"
      ]
     },
-    "width": "_"
+    "width": 63
    },
    "tool-bar": "outliner-domains"
   }
@@ -126,7 +126,7 @@
     },
     "modal": "none"
    },
-   "user": "4",
+   "user": 4,
    "world": {
     "x": 118.52406077449695,
     "y": 0,
@@ -155,7 +155,7 @@
  },
  "parts": {
   "core": {
-   "color": "light",
+   "color": "dark",
    "debug": "hide-debug",
    "era": "modern"
   }

@@ -1,6 +1,6 @@
 {
  "name": "EJAugust",
- "extends": "app",
+ "extends": "app.~",
  "actions": {
   "pathname-translate-canonical": [
    "PATHNAME",

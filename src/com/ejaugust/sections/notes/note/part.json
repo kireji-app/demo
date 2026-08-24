@@ -1,6 +1,6 @@
 {
  "abstract": true,
- "extends": "mix",
+ "extends": "mix.~",
  "actions": {
   "date-nice": [
    "UNIX_TIMESTAMP"

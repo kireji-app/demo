@@ -1,12 +1,12 @@
-const attack = 0.75
+const attack = 0.35
 const volume = 0.13
 const release = 0.9
-const endTime = START_TIME + OrbitalSoundtrack.beatLength * 4 + release
+const endTime = START_TIME + OrbitalSoundtrack.beatLength * 3 + release
 
 const envelope = Sound.context.createGain()
 envelope.gain.setValueAtTime(0, START_TIME)
 envelope.gain.linearRampToValueAtTime(volume, START_TIME + attack)
-envelope.gain.setValueAtTime(volume, START_TIME + OrbitalSoundtrack.beatLength * 4 - release)
+envelope.gain.setValueAtTime(volume, START_TIME + OrbitalSoundtrack.beatLength * 3 - release)
 envelope.gain.linearRampToValueAtTime(0, endTime)
 envelope.connect(OrbitalSoundtrack.padFilter)
 
@@ -21,5 +21,15 @@ for (const tone of TONES) {
   oscillator.connect(envelope)
   oscillator.start(START_TIME)
   oscillator.stop(endTime + 0.1)
+
+  // Track and manage node.
+  OrbitalSoundtrack.activeNodes.add(oscillator)
+  oscillator.onended = () => {
+   oscillator.onended = null
+   OrbitalSoundtrack.activeNodes.delete(oscillator)
+   try { oscillator.stop() } catch { }
+   oscillator.disconnect()
+   envelope.disconnect()
+  }
  }
 }

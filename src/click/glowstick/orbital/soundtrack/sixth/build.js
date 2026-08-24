@@ -1,5 +1,5 @@
 define(thisPart, {
  cardinality: {
-  value: 8n
+  value: 6n
  }
 })

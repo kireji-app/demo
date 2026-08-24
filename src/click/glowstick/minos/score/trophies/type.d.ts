@@ -9,7 +9,7 @@ declare interface IMinosGameScoreTrophies
  readonly meta: IMinosGameTrophyCategory
  readonly moveLimit: IMinosGameTrophyCategory
  readonly special: IMinosGameTrophyCategory
- readonly shop: IMinosGameTrophyCategory
+ readonly shop: IMinosGameTrophyShopCategory
  readonly level: IMinosGameTrophyCategory
 
  // Components.

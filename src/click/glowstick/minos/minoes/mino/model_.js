@@ -1,1 +1,0 @@
-return Number(thisMinosMino.rid)

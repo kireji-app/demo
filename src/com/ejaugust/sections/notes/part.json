@@ -1,4 +1,4 @@
 {
  "name": "EJAugustNotes",
- "extends": "sections"
+ "extends": "sections.~"
 }

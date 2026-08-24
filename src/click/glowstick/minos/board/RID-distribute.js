@@ -1,4 +1,4 @@
-MinosBoard.updateRID(NEW_RID)
+MinosBoard.updateRID(RID_IN)
 
 MinosBoard.activeTiles.clear()
 
@@ -9,12 +9,12 @@ for (let rowColumnIndex = 0; rowColumnIndex < MinosBoard.width; rowColumnIndex++
 
 for (const tile of MinosBoard.allTiles) {
 
- if (NEW_RID & 1n) {
+ if (RID_IN & 1n) {
   MinosBoard.activeTiles.add(tile)
  } else {
   MinosBoard.filledColumns.delete(tile.x)
   MinosBoard.filledRows.delete(tile.y)
  }
 
- NEW_RID >>= 1n
+ RID_IN >>= 1n
 }
