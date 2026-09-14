@@ -1,6 +1,6 @@
 {
  "name": "GlowstickGame",
- "extends": "app.~",
+ "prototype": "app.~",
  "actions": {
   "point": [
    "POINTER_EVENT",

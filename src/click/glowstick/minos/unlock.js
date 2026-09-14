@@ -1,4 +1,4 @@
 if (!MinosGame.locked)
- throw makeError('already unlocked')
+ throw __error('already unlocked')
 
 MinosGame.locked = false

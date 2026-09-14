@@ -1,0 +1,1 @@
+return `Clear the board in only ${thisMinosTrophy.isAbstract ? "{n}" : thisMinosTrophy.subdomain} moves or less.`

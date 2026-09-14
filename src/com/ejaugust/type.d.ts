@@ -12,7 +12,7 @@ declare interface IEJAugust
  readonly "linkedin.svg": string
 
  // Properties.
- /** An object that maps canonical link pathnames of notes back to their true key (their creation timestamp). */
+ /** An object that maps canonical link pathnames of notes back to their subdomain (their creation timestamp). */
  readonly canonicalLinks: Record<string, string>
  readonly topics: Record<string, IEJAugustNote[]>
 }

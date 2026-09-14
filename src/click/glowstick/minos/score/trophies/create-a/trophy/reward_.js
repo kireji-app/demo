@@ -1,1 +1,0 @@
-return thisMinosShapeTrophy.key * 200

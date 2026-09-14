@@ -1,7 +1,7 @@
 /** @type {IMinosGameMinoPointerConfig} */
 const pointerConfig = MinosGame.modal.shop.enabled ? {
  click() {
-  MinosGame.modal.shop.target.ensureRID(BigInt(thisMinosMino.key.slice(4)))
+  MinosGame.modal.shop.target.ensureRID(BigInt(thisMinosMino.subdomain.slice(4)))
  },
  POINTER_EVENT,
  TARGET_ELEMENT

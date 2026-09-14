@@ -1,0 +1,25 @@
+{
+ "version": "0.194",
+ "mapping": false,
+ "verbosity": 0,
+ "defaultHost": "river-road.ejaugust.com",
+ "resetLocalState": true,
+ "includeWarning": false,
+ "includeDesktop": "demo",
+ "includeKirejiApp": "demo",
+ "repositoryUrl": "https://github.com/kireji-app/demo",
+ "publicHosts": [
+  "river-road.ejaugust.com",
+  "kireji.app",
+  "issue-tracker.kireji.app",
+  "desktop.parts",
+  "about.desktop.parts",
+  "terminal.desktop.parts",
+  "abstract.parts",
+  "core.parts",
+  "ejaugust.com",
+  "glowstick.click",
+  "minos.glowstick.click",
+  "orbital.glowstick.click"
+ ]
+}

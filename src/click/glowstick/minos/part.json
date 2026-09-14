@@ -1,4 +1,4 @@
 {
  "name": "MinosGame",
- "extends": "app.~"
+ "prototype": "app.~"
 }

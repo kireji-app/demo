@@ -7,7 +7,7 @@ Pointer.handle({
   if (REPLACEMENT_INDEX === undefined) {
    MinosGame.score.points.incrementRID(BigInt(targetMinoSellValue))
    if ([MinosGame.primitives.radialBomb, MinosGame.primitives.crosshairBomb].includes(targetMino.primitive))
-    MinosGame.score.trophies.shop.armsDealer.set()
+    MinosGame.score.trophies.shop.armsDealer.fillRID()
    targetMino.randomize()
   } else {
    const trueIndex = BigInt(REPLACEMENT_INDEX) + BigInt(REPLACEMENT_INDEX >= targetMinoIndex)
@@ -16,11 +16,11 @@ Pointer.handle({
    MinosGame.score.points.incrementRID(BigInt(profit))
    targetMino.rid = trueIndex
    if ([MinosGame.primitives.radialBomb, MinosGame.primitives.crosshairBomb].includes(primitive))
-    MinosGame.score.trophies.shop.buyABomb.set()
+    MinosGame.score.trophies.shop.buyABomb.fillRID()
    else if (primitive === MinosGame.primitives.easyPrimitives[0])
-    MinosGame.score.trophies.shop.buyAMino.set()
+    MinosGame.score.trophies.shop.buyAMino.fillRID()
 
-   MinosGame.score.trophies.shop.myFirstTrade.set()
+   MinosGame.score.trophies.shop.myFirstTrade.fillRID()
   }
 
   MinosModal.arm = MinosModal.none

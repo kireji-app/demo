@@ -1,5 +1,6 @@
 ## Don't track the build output archive.
-.versions/
+build/
+.version/
 
 ## Don't track node packages.
 node_modules/

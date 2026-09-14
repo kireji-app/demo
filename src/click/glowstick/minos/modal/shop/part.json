@@ -1,6 +1,6 @@
 {
  "name": "MinosShopModal",
- "extends": "mix.~",
+ "prototype": "mix.~",
  "actions": {
   "open": [
    "TARGET_MINO"

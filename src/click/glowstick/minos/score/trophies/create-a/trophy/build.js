@@ -1,4 +1,4 @@
-const shapeWidth = BigInt(thisMinosShapeTrophy.key)
+const shapeWidth = BigInt(thisMinosShapeTrophy.subdomain)
 const shapeSize = shapeWidth * shapeWidth
 const boardWidth = BigInt(MinosGame.board.width)
 

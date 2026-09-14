@@ -1,5 +1,5 @@
 MinosModal.model = {
  shop: {
-  target: TARGET_MINO?.key ?? "mino0"
+  target: TARGET_MINO?.subdomain ?? "mino0"
  }
 }

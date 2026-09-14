@@ -1,6 +1,6 @@
 {
  "name": "OrbitalSoundtrack",
- "extends": "mix.~",
+ "prototype": "mix.~",
  "order": [
   "sixth",
   "measure"

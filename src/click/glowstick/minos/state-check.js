@@ -34,7 +34,7 @@ if (MinosBombLayer.arm !== MinosBombLayer.none) setTimeout(() => {
  if (maskedRID !== MinosBoard.rid) {
   const cachedActiveTiles = MinosBoard.activeTiles.size
   if (cachedActiveTiles === 1 && isRadialBomb)
-   MinosScore.trophies.special.overkill.set()
+   MinosScore.trophies.special.overkill.fillRID()
   MinosBoard.rid = maskedRID
   const earnings = cachedActiveTiles - MinosBoard.activeTiles.size
   debug(`Earned ${earnings} points!`)
@@ -42,8 +42,8 @@ if (MinosBombLayer.arm !== MinosBombLayer.none) setTimeout(() => {
   MinosMinoes.forEach(mino => mino.recompute())
  }
 
- MinosScore.trophies.basic.boom.set()
- MinosScore.usedBomb.set()
+ MinosScore.trophies.basic.boom.fillRID()
+ MinosScore.usedBomb.fillRID()
  MinosScore.trophies.checkState()
  MinosGame.checkState()
 }, 250)
@@ -97,13 +97,13 @@ else if (MinosBoard.rid === 0n) setTimeout(() => {
   MinosBoard.scrambleRID()
   MinosMinoes.scrambleRID()
   if (!MinosScore.usedBomb.model)
-   MinosScore.trophies.special.pacifist.set()
+   MinosScore.trophies.special.pacifist.fillRID()
   if (MinosScore.moves.rid <= 20n) {
-   MinosScore.trophies.moveLimit[20].set()
+   MinosScore.trophies.moveLimit[20].fillRID()
    if (MinosScore.moves.rid <= 10n) {
-    MinosScore.trophies.moveLimit[10].set()
+    MinosScore.trophies.moveLimit[10].fillRID()
     if (MinosScore.moves.rid <= 4n)
-     MinosScore.trophies.moveLimit[4].set()
+     MinosScore.trophies.moveLimit[4].fillRID()
    }
   }
   MinosScore.usedBomb.clearRID()

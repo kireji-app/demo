@@ -3,7 +3,7 @@ return /* html */`
  <span class=details>
   <span class=topic>${thisNote.topic}</span>
   <flex-spacer></flex-spacer>
-  <span class=date>${thisNote.niceDate(thisNote.key)}</span>
+  <span class=date>${thisNote.niceDate(thisNote.subdomain)}</span>
  </span>
  <h3>${thisNote.title}</h3>
  <p>

@@ -1,6 +1,6 @@
 {
  "name": "GlowstickWorld",
- "extends": "walkable.~",
+ "prototype": "walkable.~",
  "points": [
     0,  64,
   128,   0,

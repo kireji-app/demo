@@ -3,13 +3,14 @@
   "kireji": {
    "editor": {
     "tab-group": {
-     "activeTabIndex": 0,
-     "previewTabIndex": 0,
      "openTabs": [
       {
-       "host": "kireji.app"
+       "host": "kireji.app",
+       "payload": 0
       }
-     ]
+     ],
+     "activeTabIndex": 0,
+     "previewTabIndex": 0
     },
     "sections": {
      "about": true
@@ -150,7 +151,14 @@
  },
  "com": {
   "ejaugust": {
-   "sections": "home"
+   "sections": "home",
+   "river-road": {
+    "camera": {
+     "z": 0,
+     "x": -6.5,
+     "y": 155.5
+    }
+   }
   }
  },
  "parts": {

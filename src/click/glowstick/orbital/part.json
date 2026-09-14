@@ -1,4 +1,4 @@
 {
  "name": "OrbitalGame",
- "extends": "gltf-game.~"
+ "prototype": "gltf-game.~"
 }

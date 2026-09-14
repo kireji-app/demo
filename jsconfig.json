@@ -10,6 +10,6 @@
  ],
  "include": [
   "src/**/*",
-  "node_modules/kireji/src/**/*.d.ts"
+  "node_modules/kireji/**/*.d.ts"
  ]
 }

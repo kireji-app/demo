@@ -14,7 +14,7 @@ for (const trophy of MinosTrophies.possible) {
 }
 
 for (const trophy of metaTrophies) {
- if (trophy.key === "meta")
+ if (trophy.subdomain === "meta")
   continue
  if (trophy.isEarned)
   MinosTrophies.earned.add(trophy)

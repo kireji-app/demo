@@ -1,5 +1,5 @@
 {
- "extends": "note..",
+ "prototype": "note..",
  "actions": {
   "point": [
    "POINTER_EVENT",

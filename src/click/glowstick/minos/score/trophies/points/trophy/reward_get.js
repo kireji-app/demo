@@ -1,0 +1,1 @@
+return thisMinosPointsTrophy.subdomain / 10

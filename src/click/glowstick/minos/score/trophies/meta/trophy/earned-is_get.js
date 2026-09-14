@@ -1,5 +1,5 @@
 /** @type {IMinosGameTrophyCategory} */
-const category = MinosTrophies[thisMinosMetaTrophy.key]
+const category = MinosTrophies[thisMinosMetaTrophy.subdomain]
 
 for (const trophy of category) {
  if (trophy === thisMinosMetaTrophy)

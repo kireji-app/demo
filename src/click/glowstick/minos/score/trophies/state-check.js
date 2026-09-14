@@ -10,7 +10,7 @@ for (const trophy of MinosTrophies.earned) {
   continue
 
  if (trophy[".."] === MinosTrophies.meta) {
-  if (trophy.key !== "meta")
+  if (trophy.subdomain !== "meta")
    newMetaTrophies.add(trophy)
   else
    newMetaMetaTrophy.add(trophy)
@@ -22,7 +22,7 @@ for (const trophy of MinosTrophies.earned) {
 if (newTrophies.size || newMetaTrophies.size) {
  for (const trophy of [...newTrophies, ...newMetaTrophies, ...newMetaMetaTrophy]) {
   debug(`
- 🏆 ${trophy[".."].title}: ${trophy.key} 🏆
+ 🏆 ${trophy[".."].title}: ${trophy.subdomain} 🏆
  📝 ${trophy.description}
  💰 ${trophy.reward} points
 `)

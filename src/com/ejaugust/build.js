@@ -4,7 +4,7 @@ define(EJAugust, {
   resolve() {
    return EJAugustNotes.reduce((result, note) => {
     if (note.pathname)
-     result[note.pathname.slice(1)] = note.key
+     result[note.pathname.slice(1)] = note.subdomain
     return result
    }, {})
   }

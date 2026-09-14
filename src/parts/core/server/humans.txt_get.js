@@ -15,4 +15,4 @@ return `/* TEAM */
  Standards: HTML, CSS, JS
  Dev Tools: Debian, nginx, pm2, Let's Encrypt, Node.js, Kireji, NPM, VS Code, Git, GitHub
  Art Tools: ProCreate, GIMP, Blender
- GitHub: ${_.gitHubRepo}`
+ GitHub: ${config.repositoryUrl}`

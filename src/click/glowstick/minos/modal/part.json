@@ -1,6 +1,6 @@
 {
  "name": "MinosModal",
- "extends": "match.~",
+ "prototype": "match.~",
  "actions": {
   "close": [
    "POINTER_EVENT",

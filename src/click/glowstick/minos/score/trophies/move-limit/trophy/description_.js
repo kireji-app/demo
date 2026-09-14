@@ -1,1 +1,0 @@
-return `Clear the board in only ${thisMinosTrophy.isAbstract ? "{n}" : thisMinosTrophy.key} moves or less.`
