@@ -1,1 +1,1 @@
-Q("#bomb").innerHTML = MinosBombLayer["part.html"]
+Q("#bomb").innerHTML = MinosBombLayer["domain.html"]

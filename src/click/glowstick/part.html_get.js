@@ -1,1 +1,1 @@
-return GlowstickWorld["part.html"]
+return GlowstickWorld["domain.html"]

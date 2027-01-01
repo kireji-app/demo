@@ -1,5 +1,5 @@
-define(thisPart, {
+define(thisDomain, {
  cardinality: {
-  value: BigInt(OrbitalSoundtrack.manifest.chords.length)
+  value: BigInt(OrbitalSoundtrack["chords.json"].length)
  }
 })

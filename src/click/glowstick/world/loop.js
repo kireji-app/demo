@@ -1,7 +1,7 @@
 const cameraGoal = Vector.multiply(GlowstickWorld.position, -1)
 const epsilon = 0.00001
 if (Math.abs(cameraGoal.x - GlowstickWorld.camera.x) > epsilon || Math.abs(cameraGoal.z - GlowstickWorld.camera.z) > epsilon) {
- const cameraSmoothing = Era.arm === Era.vintage ? 0 : 300 / Client.deltaTime
+ const cameraSmoothing = Theme.arm === Theme.nostalgic ? 0 : 300 / Client.deltaTime
  GlowstickWorld.camera = Vector.multiply(Vector.add(Vector.multiply(GlowstickWorld.camera, cameraSmoothing), cameraGoal), 1 / (cameraSmoothing + 1))
  GlowstickWorld.element.style.setProperty("--x", GlowstickWorld.camera.x)
  GlowstickWorld.element.style.setProperty("--z", GlowstickWorld.camera.z)

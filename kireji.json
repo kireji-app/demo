@@ -1,14 +1,13 @@
 {
- "version": "0.194",
+ "modules": ["../kireji-studio"],
+ "version": "0.195",
  "mapping": false,
- "verbosity": 0,
- "defaultHost": "river-road.ejaugust.com",
- "resetLocalState": true,
+ "verbosity": 100,
+ "defaultHostname": "kireji.app",
  "includeWarning": false,
  "includeDesktop": "demo",
- "includeKirejiApp": "demo",
- "repositoryUrl": "https://github.com/kireji-app/demo",
- "publicHosts": [
+ "modelTestDepth": 0,
+ "publicHostnames": [
   "river-road.ejaugust.com",
   "kireji.app",
   "issue-tracker.kireji.app",

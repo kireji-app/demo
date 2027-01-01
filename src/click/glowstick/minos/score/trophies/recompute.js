@@ -5,7 +5,7 @@ MinosTrophies.earned.clear()
 const metaTrophies = []
 
 for (const trophy of MinosTrophies.possible) {
- if (trophy[".."] === MinosTrophies.meta) {
+ if (trophy.parent === MinosTrophies.meta) {
   metaTrophies.push(trophy)
   continue
  }
@@ -14,7 +14,7 @@ for (const trophy of MinosTrophies.possible) {
 }
 
 for (const trophy of metaTrophies) {
- if (trophy.subdomain === "meta")
+ if (trophy.label === "meta")
   continue
  if (trophy.isEarned)
   MinosTrophies.earned.add(trophy)

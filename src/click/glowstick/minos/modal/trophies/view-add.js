@@ -1,2 +1,2 @@
-MinosGame.container.setAttribute("data-modal", MinosTrophiesModal.subdomain)
-Q("#modal").innerHTML = MinosTrophiesModal["part.html"]
+MinosGame.container.setAttribute("data-modal", MinosTrophiesModal.label)
+Q("#modal").innerHTML = MinosTrophiesModal["domain.html"]

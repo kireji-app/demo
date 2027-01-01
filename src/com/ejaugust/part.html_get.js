@@ -8,7 +8,7 @@ return EJAugust.scroller.wrap(
   `</a>`
  ) +
  "</header>" + (
-  "\n<article id=notebook-section>" + EJAugustSections["part.html"] + "\n</article>\n"
+  "\n<article id=notebook-section>" + EJAugustSections["domain.html"] + "\n</article>\n"
  ) +
  "<footer>" + (
   "<section id=quick-links>" + (
@@ -16,7 +16,7 @@ return EJAugust.scroller.wrap(
    `<a ${_.pointAttr()} id=footer-top href=${EJAugust.canonicalURL}><span class=unicode-icon>↑</span> Back to Top</a>`
   ) +
   "</section>" +
-  `<a ${_.pointAttr()} class=external  title="Visit Site Repo" id=k-logo href="${config.repositoryUrl}#readme"><pre>${_.welcomeMessage.replace("k =", "<span id=k>k</span> =")}</pre></a>` +
+  `<a ${_.pointAttr()} class=external  title="Visit Site Repo" id=k-logo href="${_["repository.url"]}#readme"><pre>${welcomeMessage.replace("k =", "<span id=k>k</span> =")}</pre></a>` +
   "<section id=social>" + (
    `<a ${_.pointAttr()} class=external  title="My GitHub Profile" href=https://github.com/EJAugust>${EJAugust["github.svg"]}</a>` +
    `<a ${_.pointAttr()} class=external  title="Me on LinkedIn" href=https://linkedin.com/in/kireji>${EJAugust["linkedin.svg"]}</a>` +

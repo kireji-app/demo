@@ -1,0 +1,1 @@
+return `Clear the board in only ${thisMinosTrophy.label.startsWith("a-") ? "{n}" : thisMinosTrophy.label} moves or less.`

@@ -2,7 +2,7 @@ declare interface IGlowstickUser
  extends IPart<IGlowstickGame, null>,
  IWebView {
 
- // Components.
+ // Parts.
  /** Converts the given vector into a bigint that can be used as the user's RID. */
  readonly vectorToRID(VECTOR: IVector3): bigint | undefined
 

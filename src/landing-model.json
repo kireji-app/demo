@@ -1,21 +1,6 @@
 {
  "app": {
   "kireji": {
-   "editor": {
-    "tab-group": {
-     "openTabs": [
-      {
-       "host": "kireji.app",
-       "payload": 0
-      }
-     ],
-     "activeTabIndex": 0,
-     "previewTabIndex": 0
-    },
-    "sections": {
-     "about": true
-    }
-   },
    "issue-tracker": {
     "active-overlay": "command-palette",
     "filters": {
@@ -44,7 +29,7 @@
     },
     "outliner-types": {
      "folder-mask": [
-      "part.abstract.parts"
+      "a-part.abstract.parts"
      ]
     },
     "width": 63
@@ -129,22 +114,26 @@
    },
    "user": 4,
    "world": {
-    "x": 118.52406077449695,
+    "x": 120.95735793119238,
     "y": 0,
-    "z": 69.67280000000008
+    "z": 65.73602500000003
    },
    "orbital": {
+    "soundtrack": {
+     "sixth": 0,
+     "measure": 0
+    },
     "levels": {
      "corridor": {
-      "x": 30,
-      "y": -16,
-      "z": 95
+      "x": 1.1743125486322707,
+      "y": 0,
+      "z": -24.50480060014888
      }
     },
     "camera": {
      "z": 0,
-     "x": 18.5,
-     "y": 241.5
+     "x": 1.5,
+     "y": 180.5
     }
    }
   }
@@ -153,10 +142,21 @@
   "ejaugust": {
    "sections": "home",
    "river-road": {
+    "soundtrack": {
+     "sixth": 0,
+     "measure": 0
+    },
     "camera": {
      "z": 0,
-     "x": -6.5,
-     "y": 155.5
+     "x": 9.5,
+     "y": 20.5
+    },
+    "levels": {
+     "home": {
+      "x": 2029,
+      "y": 289,
+      "z": -685
+     }
     }
    }
   }
@@ -165,7 +165,8 @@
   "core": {
    "color": "dark",
    "debug": "hide-debug",
-   "era": "modern"
+   "theme": "modern",
+   "reset-state": true
   }
  }
 }

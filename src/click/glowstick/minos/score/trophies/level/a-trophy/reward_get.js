@@ -1,0 +1,1 @@
+return thisMinosPointsTrophy.label * 100

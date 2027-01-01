@@ -1,8 +1,0 @@
-{
- "prototype": "note..",
- "actions": {
-  "listener": [
-   "SENDER"
-  ]
- }
-}

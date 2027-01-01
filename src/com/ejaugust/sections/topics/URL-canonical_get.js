@@ -1,1 +1,0 @@
-return `https://${EJAugust.host}${EJAugustTopics.canonicalPathname}`

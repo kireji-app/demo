@@ -1,9 +1,0 @@
-{
- "name": "MinosTrophiesModal",
- "prototype": "mix.~",
- "actions": {
-  "open": [
-   "SCROLL_TO"
-  ]
- }
-}

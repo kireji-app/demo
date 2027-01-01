@@ -1,7 +1,7 @@
 declare interface IEJAugustNotes
  extends IAppSections<IEJAugustSections, IEJAugustNote> {
 
- // Subparts.
+ // Subdomains.
  readonly 1743765678: IEJAugustNote
  readonly 1743772658: IEJAugustNote
  readonly 1749276077: IEJAugustNote

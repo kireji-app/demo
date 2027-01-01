@@ -1,7 +1,7 @@
 declare interface ICom
  extends IMix<IComApp, IEJAugust> {
 
- // Subparts.
+ // Subdomains.
  readonly ejaugust: IEJAugust
 }
 

@@ -1,1 +1,1 @@
-return MinosModal.arm["part.html"] ?? ""
+return MinosModal.arm["domain.html"] ?? ""

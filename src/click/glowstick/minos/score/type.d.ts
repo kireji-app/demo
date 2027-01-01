@@ -2,7 +2,7 @@ declare interface IMinosGameScore
  extends IPart<IMinosGame, null>,
  IWebView {
 
- // Subparts.
+ // Subdomains.
  readonly points: IMinosGameScorePoints
  readonly level: IMinosGameScoreLevel
  readonly trophies: IMinosGameScoreTrophies

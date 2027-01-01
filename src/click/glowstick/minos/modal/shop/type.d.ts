@@ -1,11 +1,11 @@
 declare interface IMinosGameModalShop
  extends IMix<IMinosGameModal, IPart<IMinosGameModalShop, null>> {
 
- // Subparts.
+ // Subdomains.
  readonly target: IPart<IMinosGameModalShop, null>
  readonly scroller: IScroller<IMinosGameModalShop>
 
- // Components.
+ // Parts.
  /** Opens the shop options for the given mino. */
  readonly open(MINO): void
  /** The pointer event handler that reacts to picking an option from the shop modal. */

@@ -1,7 +1,7 @@
 declare interface IGlowstickGame
  extends IClickApp {
 
- // Subparts.
+ // Subdomains.
  readonly user: IGlowstickUser
  readonly world: IGlowstickWorld
  readonly minos: IMinosGame

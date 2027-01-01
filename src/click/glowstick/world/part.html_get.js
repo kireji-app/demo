@@ -4,15 +4,15 @@ const width = Math.max(...points.flatMap(point => point[0])) * scale
 const height = Math.max(...points.flatMap(point => point[1])) * scale
 
 const props = []
-for (let index = 0; index < GlowstickWorld.manifest.props.length; index += 7) {
- const [sheetIndex, top, left, width, height, offsetLeft, offsetTop] = GlowstickWorld.manifest.props.slice(index, index + 7)
- const sheetData = GlowstickWorld.manifest.sheets[sheetIndex]
+for (let index = 0; index < GlowstickWorld["world.json"].props.length; index += 7) {
+ const [sheetIndex, top, left, width, height, offsetLeft, offsetTop] = GlowstickWorld["world.json"].props.slice(index, index + 7)
+ const sheetData = GlowstickWorld["world.json"].sheets[sheetIndex]
  props.push({ sheet: { name: sheetData[0], width: sheetData[1], height: sheetData[2] }, top, left, width, height, offsetLeft, offsetTop })
 }
 
 const layout = []
-for (let index = 0; index < GlowstickWorld.manifest.layout.length; index += 3) {
- const [propIndex, left, top] = GlowstickWorld.manifest.layout.slice(index, index + 3)
+for (let index = 0; index < GlowstickWorld["world.json"].layout.length; index += 3) {
+ const [propIndex, left, top] = GlowstickWorld["world.json"].layout.slice(index, index + 3)
  layout.push({ prop: props[propIndex], propIndex, left, top })
 }
 
@@ -57,7 +57,7 @@ return /* html */`
  </svg>
 ${layout.map(({ prop: { sheet: { name, width: sheetWidth, height: sheetHeight }, width, height, offsetLeft, offsetTop, top: propTop, left: propLeft }, top, left }) => /* html */`
  <prop- style="--x:${left - offsetLeft};--z:${top - offsetTop};--z-index:${top};--w:${width};--h:${height};--bg-x:${propLeft};--bg-z:${propTop};--sheet:var(${name});--bg-w:${sheetWidth};--bg-h:${sheetHeight}"></prop->`).join("")}
- ${GlowstickUser["part.html"]}
+ ${GlowstickUser["domain.html"]}
 </world->
 <ui->
  <span class=debug>

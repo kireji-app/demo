@@ -78,7 +78,7 @@ body.modern #ejaugust_com #note-links>a>* {
  margin: 0;
 }
 
-body.vintage:is(.dark, .light) #note-links>a {
+body.nostalgic:is(.dark, .light) #note-links>a {
  display: grid;
  grid-template:
   "link" 1fr
@@ -92,7 +92,7 @@ body.vintage:is(.dark, .light) #note-links>a {
  margin-bottom: 24px;
 }
 
-body.vintage #note-links>a>h3 {
+body.nostalgic #note-links>a>h3 {
  margin: 0;
  grid-area: link;
  text-decoration: underline;
@@ -101,32 +101,32 @@ body.vintage #note-links>a>h3 {
  font-weight: 500 !important;
 }
 
-body.vintage.dark #note-links>a>h3 {
+body.nostalgic.dark #note-links>a>h3 {
  color: aqua;
 }
 
-body.vintage #note-links>a>h3:active {
+body.nostalgic #note-links>a>h3:active {
  color: red;
 }
 
-body.vintage #note-links>a>p {
+body.nostalgic #note-links>a>p {
  margin: 0;
  grid-area: body;
 }
 
-body.vintage #note-links>a>.details {
+body.nostalgic #note-links>a>.details {
  grid-area: details;
 }
 
-body.vintage #note-links>a>.details .topic::after {
+body.nostalgic #note-links>a>.details .topic::after {
  content: " - "
 }
 
-body.vintage #note-links>a::before {
+body.nostalgic #note-links>a::before {
  content: "";
  position: absolute;
  left: 0;
- background: var(--note-notes-sections-ejaugust-com--part-png);
+ background: var(--note-notes-sections-ejaugust-com--domain.png);
  background-size: contain;
  top: 0;
  height: 16px;

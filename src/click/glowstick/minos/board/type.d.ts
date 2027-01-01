@@ -2,7 +2,7 @@ declare interface IMinosGameBoard
  extends IPart<IMinosGame, null>,
  IWebView {
 
- // Components.
+ // Parts.
  /** The width (and height) of the square game board. */
  readonly width: number
  /** *Client-only*

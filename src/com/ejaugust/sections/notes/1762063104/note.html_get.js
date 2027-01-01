@@ -1,4 +1,4 @@
-return `<p>This notebook is a part in the Kireji Demo Ecosystem, where it's represented by runtime controllers in the <code>"ejaugust.com"</code> namespace.</p>
+return `<p>This notebook is a domain in the Kireji Demo Ecosystem, where it's represented by runtime controllers in the <code>"ejaugust.com"</code> namespace.</p>
 <p>This notebook can be in ${EJAugust.cardinality} states. This tells us the size of the notebook's configuration space.</pre>
 <p>When you interact with the notebook, you change its state (even when you're just scrolling the page). Right now, its current state is:</p>
 <pre id=current-state-app>${EJAugust.rid}</pre>

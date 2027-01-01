@@ -1,0 +1,1 @@
+return MIN + Math.random() * (MAX - MIN)

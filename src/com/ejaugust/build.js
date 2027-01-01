@@ -1,10 +1,10 @@
 define(EJAugust, {
  topics: { value: {} },
  canonicalLinks: {
-  resolve() {
+  lazy() {
    return EJAugustNotes.reduce((result, note) => {
     if (note.pathname)
-     result[note.pathname.slice(1)] = note.subdomain
+     result[note.pathname.slice(1)] = note.label
     return result
    }, {})
   }

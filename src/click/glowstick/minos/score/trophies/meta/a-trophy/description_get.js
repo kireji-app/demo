@@ -1,0 +1,1 @@
+return `Earn all of the ${MinosTrophies[thisMinosMetaTrophy.label].title?.replaceAll(" ", "-") ?? "{category title}"} trophies.`

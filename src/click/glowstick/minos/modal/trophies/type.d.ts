@@ -1,10 +1,10 @@
 declare interface IMinosGameModalTrophies
  extends IPart<IMinosGameModal, null> {
 
- // Subparts.
+ // Subdomains.
  readonly scroller: IScroller<IMinosGameModalTrophies>
 
- // Components.
+ // Parts.
  readonly open(): void
 }
 

@@ -1,1 +1,1 @@
-return OrbitalSoundtrack.manifest.chords[thisPart.rid]
+return OrbitalSoundtrack["chords.json"][thisDomain.rid]

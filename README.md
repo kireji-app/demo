@@ -14,31 +14,31 @@ The Kireji Project poses a question: **What if we could treat every web page as 
 ## Demo Apps
 These apps are in *alpha* and still undergoing research and development.
 
-<h3><a href="https://ejaugust.com"><img src="https://raw.githubusercontent.com/kireji-app/demo/refs/heads/main/src/com/ejaugust/part.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>EJ's Notebook</sup></a></h3>
+<h3><a href="https://ejaugust.com"><img src="https://raw.githubusercontent.com/kireji-app/demo/refs/heads/main/src/com/ejaugust/domain.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>EJ's Notebook</sup></a></h3>
 
 - Essays and notes about the concepts that drive the project.
 
-<h3><a href="https://kireji.app"><img src="https://raw.githubusercontent.com/kireji-app/kireji/refs/heads/main/src/app/kireji/part.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Part Viewer</sup></a></h3>
+<h3><a href="https://kireji.app"><img src="https://raw.githubusercontent.com/kireji-app/kireji/refs/heads/main/src/app/kireji/domain.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Kireji Studio</sup></a></h3>
 
-- Explore the Demo Ecosystem and its parts and components using an IDE-style app.
+- Explore the Demo Ecosystem and its domains and parts using an IDE-style app.
 
-<h3><a href="https://glowstick.click"><img src="https://raw.githubusercontent.com/kireji-app/demo/refs/heads/main/src/click/glowstick/part.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Glowstick</sup></a></h3>
+<h3><a href="https://glowstick.click"><img src="https://raw.githubusercontent.com/kireji-app/demo/refs/heads/main/src/click/glowstick/domain.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Glowstick</sup></a></h3>
 
 - A simple, work-in-progress top-down pixel art game showcasing the framework's 2D game engine.
 
-<h3><a href="https://orbital.glowstick.click"><img src="https://raw.githubusercontent.com/kireji-app/demo/refs/heads/main/src/click/glowstick/orbital/part.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Orbital</sup></a></h3>
+<h3><a href="https://orbital.glowstick.click"><img src="https://raw.githubusercontent.com/kireji-app/demo/refs/heads/main/src/click/glowstick/orbital/domain.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Orbital</sup></a></h3>
 
 - A work-in-progress first-person game showcasing the framework's 3D game engine.
 
-<h3><a href="https://minos.glowstick.click"><img src="https://raw.githubusercontent.com/kireji-app/demo/refs/heads/main/src/click/glowstick/minos/part.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Minos</sup></a></h3>
+<h3><a href="https://minos.glowstick.click"><img src="https://raw.githubusercontent.com/kireji-app/demo/refs/heads/main/src/click/glowstick/minos/domain.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Minos</sup></a></h3>
 
 - A quick and fun Tetris-like puzzle game where you place and destroy tiles to earn achievements.
 
-<h3><a href="https://desktop.parts"><img src="https://raw.githubusercontent.com/kireji-app/kireji/refs/heads/main/src/parts/desktop/part.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>desktop.parts</sup></a></h3>
+<h3><a href="https://desktop.parts"><img src="https://raw.githubusercontent.com/kireji-app/kireji/refs/heads/main/src/parts/desktop/domain.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>desktop.parts</sup></a></h3>
 
 - A familiar operating system-style desktop view that ties the rest of the apps together.
 
-<h3><a href="https://issue-tracker.kireji.app/"><img src="https://raw.githubusercontent.com/kireji-app/kireji/refs/heads/main/src/parts/abstract/part/part.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Issue Tracker</sup></a></h3>
+<h3><a href="https://issue-tracker.kireji.app/"><img src="https://raw.githubusercontent.com/kireji-app/kireji/refs/heads/main/src/parts/abstract/domain/domain.png" style="width:1.25em"/>&nbsp;&nbsp;<sup>Issue Tracker</sup></a></h3>
 
 - A simple project tracker showcasing the ongoing bugs and tasks for the ecosystem.
 

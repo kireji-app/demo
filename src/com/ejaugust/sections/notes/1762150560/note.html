@@ -12,7 +12,7 @@
 <p>The challenge for canonical URLs is to design a translation service that turns canonical URLs into Kireji URLs.</p>
 <p>Luckily, the origin is easy for the server to handle: its the same for both URLs and features the domain name being used to access the server. Adding the version number is also trivial: all canonical links point to the latest LTS version of the ecosystem which happens to be the current version of the server.</p>
 <p>So, the main task for the translation service is really just converting a human-readable pathname into a stateful hash.</p>
-<p>In Kireji, hashes are cross-origin and mean the same thing across all host names. For example:</p>
+<p>In Kireji, hashes are cross-origin and mean the same thing across all hostnames. For example:</p>
 <pre>https://<b>aaaa</b>.example.com/1.0.0/24rtgetb</pre>
 <p>is the same data as</p>
 <pre>https://<b>bbbb</b>.example.com/1.0.0/24rtgetb</pre>

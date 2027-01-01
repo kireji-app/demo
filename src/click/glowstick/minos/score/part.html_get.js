@@ -1,11 +1,11 @@
 return (
  `<button id=level ${MinosScore.level.pointAttr("viewModal")}>` + (
-  MinosScore.level["part.html"]
+  MinosScore.level["domain.html"]
  ) + "</button>" +
  `<button id=trophies ${MinosScore.trophies.pointAttr("viewModal")}>` + (
-  MinosScore.trophies["part.html"]
+  MinosScore.trophies["domain.html"]
  ) + "</button>" +
  `<button id=points ${MinosScore.points.pointAttr("viewModal")}>` + (
-  MinosScore.points["part.html"]
+  MinosScore.points["domain.html"]
  ) + "</button>"
 )

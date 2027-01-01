@@ -1,1 +1,0 @@
-return `<img src="${EJAugust.placeholderImage('part.png')}"/><span><span class=author>Eric Augustinowicz</span><br><span class=details>${thisNote.niceDate(thisNote.unixTimestamp)} ⋮ ${thisNote.topic} ⋮ ${Math.ceil(thisNote.readingLength)} min read</span></span>`

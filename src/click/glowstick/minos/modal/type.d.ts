@@ -2,12 +2,12 @@ declare interface IMinosGameModal
  extends IMatch<IMinosGame, IMinosGameModalPage>,
  IWebView {
 
- // Subparts.
+ // Subdomains.
  readonly trophies: IMinosGameModalTrophies
  readonly none: IMinosGameModalPage
  readonly shop: IMinosGameModalShop
 
- // Components.
+ // Parts.
  /** Closes any open modal. */
  readonly close(): void
 }

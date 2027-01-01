@@ -6,7 +6,7 @@ if (typeof MODEL !== "string")
 
 const minoArray = [...MinosGame.minoes]
 
-if (!minoArray.some(mino => mino.subdomain === MODEL))
+if (!minoArray.some(mino => mino.label === MODEL))
  throw __error(`can't find game mino called "${MODEL}"`)
 
 return BigInt(MODEL.slice(4))

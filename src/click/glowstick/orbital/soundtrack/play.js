@@ -75,7 +75,7 @@ music: {
    }
 
    const { measure, sixth } = OrbitalSoundtrack.modelFromRID(targetRID)
-   const chord = OrbitalSoundtrack.manifest.chords[measure]
+   const chord = OrbitalSoundtrack["chords.json"][measure]
 
    if (sixth % 2 === 0)
     OrbitalSoundtrack.playBass(chord.bass, nextTime, 1)

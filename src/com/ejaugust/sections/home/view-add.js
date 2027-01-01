@@ -1,6 +1,6 @@
-Q("#notebook-section").innerHTML = EJAugustHome["part.html"]
-Q("#part-title").textContent = Q(`.task[data-host="${EJAugust.host}"]>.title`).textContent = document.title = EJAugust.title
+Q("#notebook-section").innerHTML = EJAugustHome["domain.html"]
+Q("#domain-title").textContent = Q(`.task[data-hostname="${EJAugust.hostname}"]>.title`).textContent = document.title = EJAugust.title
 Q(`meta[name="description"]`).setAttribute("content", EJAugust.descriptionMeta)
-Q("#part-css").innerHTML = EJAugust["part.css"]
+Q("#domain-css").innerHTML = EJAugust["domain.css"]
 Q(`link[rel="canonical"]`).setAttribute("href", EJAugustHome.canonicalURL)
 Q("#footer-top").href = `${EJAugustHome.canonicalURL}#top`

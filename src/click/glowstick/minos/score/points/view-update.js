@@ -1,1 +1,1 @@
-Q("#points").innerHTML = MinosPoints["part.html"]
+Q("#points").innerHTML = MinosPoints["domain.html"]

@@ -1,1 +1,1 @@
-return MinosMinoes.map(mino => mino["part.html"]).join("")
+return MinosMinoes.map(mino => mino["domain.html"]).join("")

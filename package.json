@@ -1,8 +1,9 @@
 {
-  "devDependencies": {
-    "@webgpu/types": "^0.1.70"
-  },
-  "dependencies": {
-    "kireji": "file:../kireji/kireji-0.18.0.tgz"
-  }
+ "dependencies": {
+  "kireji": "file:../kireji"
+ },
+ "scripts": {
+  "build": "node node_modules/kireji/recover.cjs",
+  "start": "node build/recovery/0.195.js --port 38453 --debug true"
+ }
 }

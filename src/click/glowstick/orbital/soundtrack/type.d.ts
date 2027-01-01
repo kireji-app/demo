@@ -1,7 +1,7 @@
 declare interface IOrbitalSoundtrack
  extends IMix<IOrbitalGame, IPartAny> {
 
- // Subparts.
+ // Subdomains.
  /** The current measure of the song. */
  readonly measure: IPartAny & {
   readonly chord: IOrbitalSoundtrackChord
@@ -9,7 +9,8 @@ declare interface IOrbitalSoundtrack
  /** The current 6/8 note of the current measure. */
  readonly sixth: IPartAny
 
- // Components.
+ // Parts.
+ readonly "chords.json": IOrbitalSoundtrackChord[]
  readonly pause(): void
  readonly play(): void
  readonly playArpeggio(TONES, START_TIME): void
@@ -22,7 +23,7 @@ declare interface IOrbitalSoundtrack
  readonly makeNoiseBuffer(SECONDS: number): AudioBuffer
 
  // Properties.
- readonly manifest: IOrbitalSoundtrackManifest
+ readonly bpm: number
  readonly reverbIn?: ConvolverNode
  readonly dryBus?: GainNode
  readonly padFilter?: BiquadFilterNode
@@ -38,13 +39,6 @@ declare interface IOrbitalSoundtrack
  readonly noiseFilter: BiquadFilterNode
  readonly noiseBuffer: AudioBuffer
  readonly activeNodes: Set<OscillatorNode | AudioBufferSourceNode | ConstantSourceNode>
-}
-
-declare interface IOrbitalSoundtrackManifest
- extends IPartManifest {
-
- readonly chords: IOrbitalSoundtrackChord[]
- readonly bpm: number
 }
 
 interface IOrbitalSoundtrackChord {

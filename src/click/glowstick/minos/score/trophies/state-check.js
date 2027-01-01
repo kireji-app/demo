@@ -9,8 +9,8 @@ for (const trophy of MinosTrophies.earned) {
  if (MinosTrophies.viewedEarned.has(trophy))
   continue
 
- if (trophy[".."] === MinosTrophies.meta) {
-  if (trophy.subdomain !== "meta")
+ if (trophy.parent === MinosTrophies.meta) {
+  if (trophy.label !== "meta")
    newMetaTrophies.add(trophy)
   else
    newMetaMetaTrophy.add(trophy)
@@ -22,11 +22,11 @@ for (const trophy of MinosTrophies.earned) {
 if (newTrophies.size || newMetaTrophies.size) {
  for (const trophy of [...newTrophies, ...newMetaTrophies, ...newMetaMetaTrophy]) {
   debug(`
- 🏆 ${trophy[".."].title}: ${trophy.subdomain} 🏆
+ 🏆 ${trophy.parent.title}: ${trophy.label} 🏆
  📝 ${trophy.description}
  💰 ${trophy.reward} points
 `)
   MinosScore.points.incrementRID(BigInt(trophy.reward))
  }
- Q("#trophies").innerHTML = MinosTrophies["part.html"]
+ Q("#trophies").innerHTML = MinosTrophies["domain.html"]
 }

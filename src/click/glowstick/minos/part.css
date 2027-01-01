@@ -130,7 +130,7 @@ body.modern #minos_glowstick_click[data-modal="shop"] .item[disabled] {
  filter: saturate(0.375);
 }
 
-body.vintage #minos_glowstick_click[data-modal="shop"] .item {
+body.nostalgic #minos_glowstick_click[data-modal="shop"] .item {
  box-shadow: var(--deep-outset);
 }
 
@@ -439,7 +439,7 @@ body.modern #minos_glowstick_click .trophies {
  }
 }
 
-body.vintage #minos_glowstick_click :is(#score, #bomb, #minoes)::before {
+body.nostalgic #minos_glowstick_click :is(#score, #bomb, #minoes)::before {
  content: "";
  position: absolute;
  left: -2px;
@@ -454,16 +454,16 @@ body.modern #minos_glowstick_click[data-modal]>#modal>h2>:is(.label, button) {
  padding: calc(var(--tile) / 2);
 }
 
-body.vintage #minos_glowstick_click {
+body.nostalgic #minos_glowstick_click {
  --px: 1px;
  --grid-color: var(--bg-un-mode);
 }
 
-body.vintage.dark #minos_glowstick_click {
+body.nostalgic.dark #minos_glowstick_click {
  --grid-color: var(--bg-dark-est);
 }
 
-body.vintage #minos_glowstick_click>section:not(#bomb) {
+body.nostalgic #minos_glowstick_click>section:not(#bomb) {
  --checker-bg: var(--bg-mode-est);
  background:
   repeating-linear-gradient(90deg,
@@ -478,7 +478,7 @@ body.vintage #minos_glowstick_click>section:not(#bomb) {
   var(--checker-bg);
 }
 
-body.vintage #minos_glowstick_click[data-modal]>#modal {
+body.nostalgic #minos_glowstick_click[data-modal]>#modal {
  --line-height: calc(1.2 * var(--default-font-size));
  --header-height: calc(var(--line-height) + 12px);
  grid-template:
@@ -486,7 +486,7 @@ body.vintage #minos_glowstick_click[data-modal]>#modal {
 }
 
 
-body.vintage #minos_glowstick_click[data-modal]>#modal>h2 {
+body.nostalgic #minos_glowstick_click[data-modal]>#modal>h2 {
  font-size: var(--default-font-size);
  line-height: calc(1.2 * var(--default-font-size));
  background-color: var(--bg);
@@ -495,7 +495,7 @@ body.vintage #minos_glowstick_click[data-modal]>#modal>h2 {
  font-weight: 400;
 }
 
-body.vintage #minos_glowstick_click[data-modal]>#modal>h2>button {
+body.nostalgic #minos_glowstick_click[data-modal]>#modal>h2>button {
  position: absolute;
  right: 3px;
  top: 3px;
@@ -506,34 +506,34 @@ body.vintage #minos_glowstick_click[data-modal]>#modal>h2>button {
  box-shadow: var(--deep-outset);
 }
 
-body.vintage #minos_glowstick_click[data-modal]>#modal>h2>button.down {
+body.nostalgic #minos_glowstick_click[data-modal]>#modal>h2>button.down {
  box-shadow: var(--deep-inset);
 }
 
-body.vintage.dark #minos_glowstick_click :is(#score, #bomb, #minoes) {
+body.nostalgic.dark #minos_glowstick_click :is(#score, #bomb, #minoes) {
  background-color: unset;
 }
 
-body.vintage #minos_glowstick_click tile- {
+body.nostalgic #minos_glowstick_click tile- {
  box-shadow: var(--deep-outset);
 }
 
-body.vintage #minos_glowstick_click[data-modal] #categories>scroller->scroll-content {
+body.nostalgic #minos_glowstick_click[data-modal] #categories>scroller->scroll-content {
  padding: var(--spacing);
  gap: var(--spacing);
 }
 
-body.vintage #minos_glowstick_click[data-modal] :is(#categories, #options) {
+body.nostalgic #minos_glowstick_click[data-modal] :is(#categories, #options) {
  background: var(--bg);
 }
 
-body.vintage #minos_glowstick_click[data-modal] #categories .category {
+body.nostalgic #minos_glowstick_click[data-modal] #categories .category {
  border: 2px groove var(--bg-mode-er);
  padding: var(--spacing);
  position: relative;
 }
 
-body.vintage #minos_glowstick_click[data-modal] #categories .category>h3 {
+body.nostalgic #minos_glowstick_click[data-modal] #categories .category>h3 {
  top: calc(var(--line-height) * -0.5 - 2px);
  left: calc(var(--line-height) / 2);
  font-weight: 400;
@@ -545,18 +545,18 @@ body.vintage #minos_glowstick_click[data-modal] #categories .category>h3 {
  position: absolute;
 }
 
-body.vintage #minos_glowstick_click[data-modal="trophies"] #categories .category .trophies {
+body.nostalgic #minos_glowstick_click[data-modal="trophies"] #categories .category .trophies {
  display: flex;
  flex-flow: column nowrap;
  gap: var(--spacing);
 }
 
-body.vintage #minos_glowstick_click[data-modal="trophies"] .item {
+body.nostalgic #minos_glowstick_click[data-modal="trophies"] .item {
  display: flex;
  flex-flow: row nowrap;
 }
 
-body.vintage #minos_glowstick_click[data-modal="trophies"] .item:before {
+body.nostalgic #minos_glowstick_click[data-modal="trophies"] .item:before {
  content: "";
  display: block;
  width: 16px;
@@ -570,33 +570,33 @@ body.vintage #minos_glowstick_click[data-modal="trophies"] .item:before {
  color: var(--bg-un-mode-er);
 }
 
-body.vintage #minos_glowstick_click[data-modal="trophies"] .item.earned:before {
+body.nostalgic #minos_glowstick_click[data-modal="trophies"] .item.earned:before {
  content: "✓";
 }
 
-body.vintage #minos_glowstick_click[data-modal="trophies"] .item {
+body.nostalgic #minos_glowstick_click[data-modal="trophies"] .item {
  flex-basis: calc(var(--default-font-size) * 1.2);
  line-height: calc(var(--default-font-size) * 1.2);
  font-size: var(--default-font-size);
 }
 
-body.vintage #minos_glowstick_click[data-modal="trophies"] .item>.label {
+body.nostalgic #minos_glowstick_click[data-modal="trophies"] .item>.label {
  font-size: inherit;
  line-height: inherit;
  padding: 0 var(--spacing);
 }
 
-body.vintage #minos_glowstick_click[data-modal="trophies"] .item.earned>.label {
+body.nostalgic #minos_glowstick_click[data-modal="trophies"] .item.earned>.label {
  color: var(--bg-dark-er);
  text-shadow: 1px 1px var(--bg-light-est);
 }
 
-body.dark.vintage #minos_glowstick_click[data-modal="trophies"] .item.earned>.label {
+body.dark.nostalgic #minos_glowstick_click[data-modal="trophies"] .item.earned>.label {
  color: var(--bg-dark-est);
  text-shadow: 1px 1px var(--bg-light-er);
 }
 
-body.vintage #minos_glowstick_click :is(#points, #level, #trophies) {
+body.nostalgic #minos_glowstick_click :is(#points, #level, #trophies) {
  box-shadow: var(--deep-outset);
  background-color: var(--bg);
  width: 100%;
@@ -604,28 +604,28 @@ body.vintage #minos_glowstick_click :is(#points, #level, #trophies) {
  text-align: center;
 }
 
-body.vintage #minos_glowstick_click[data-modal="shop"] #minoes>* {
+body.nostalgic #minos_glowstick_click[data-modal="shop"] #minoes>* {
  box-shadow: var(--deep-outset);
  background-color: var(--bg);
 }
 
-body.vintage #minos_glowstick_click[data-modal="shop"] .item>.price {
+body.nostalgic #minos_glowstick_click[data-modal="shop"] .item>.price {
  font-size: var(--default-font-size);
 }
 
-body.vintage #minos_glowstick_click #minoes button.down,
-body.vintage #minos_glowstick_click[data-modal="trophies"] #trophies,
-body.vintage #minos_glowstick_click[data-modal="shop"] #points,
-body.vintage #minos_glowstick_click #score button.down,
-body.vintage #minos_glowstick_click:not([data-modal]) #level,
-body.vintage #minos_glowstick_click[data-shop-target="0"] #minoes>:nth-child(1),
-body.vintage #minos_glowstick_click[data-shop-target="1"] #minoes>:nth-child(2),
-body.vintage #minos_glowstick_click[data-shop-target="2"] #minoes>:nth-child(3),
-body.vintage #minos_glowstick_click[data-shop-target] #minoes>.down {
+body.nostalgic #minos_glowstick_click #minoes button.down,
+body.nostalgic #minos_glowstick_click[data-modal="trophies"] #trophies,
+body.nostalgic #minos_glowstick_click[data-modal="shop"] #points,
+body.nostalgic #minos_glowstick_click #score button.down,
+body.nostalgic #minos_glowstick_click:not([data-modal]) #level,
+body.nostalgic #minos_glowstick_click[data-shop-target="0"] #minoes>:nth-child(1),
+body.nostalgic #minos_glowstick_click[data-shop-target="1"] #minoes>:nth-child(2),
+body.nostalgic #minos_glowstick_click[data-shop-target="2"] #minoes>:nth-child(3),
+body.nostalgic #minos_glowstick_click[data-shop-target] #minoes>.down {
  box-shadow: unset;
  background: transparent;
 }
 
-body.vintage #minos_glowstick_click :is(.bomb>tile-, #bomb>tile-)::after {
+body.nostalgic #minos_glowstick_click :is(.bomb>tile-, #bomb>tile-)::after {
  color: var(--accent);
 }

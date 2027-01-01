@@ -1,1 +1,0 @@
-return thisMinosShapeTrophy.subdomain * 200

@@ -412,15 +412,15 @@ body.modern #ejaugust_com .unicode-icon {
  }
 }
 
-body.vintage #ejaugust_com a {
+body.nostalgic #ejaugust_com a {
  color: blue;
 }
 
-body.vintage.dark #ejaugust_com a {
+body.nostalgic.dark #ejaugust_com a {
  color: cyan;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content {
+body.nostalgic #ejaugust_com>scroller->scroll-content {
  display: grid;
  grid-template: "nav banner" 128px
   "nav article" minmax(calc(var(--app-height) - 128px), auto) / 140px minmax(auto, min(650px, calc(100% - 140px - 64px)));
@@ -428,33 +428,33 @@ body.vintage #ejaugust_com>scroller->scroll-content {
  font-size: 12px;
 }
 
-body.vintage #ejaugust_com #notebook-section {
+body.nostalgic #ejaugust_com #notebook-section {
  display: flex;
  flex-direction: column;
  grid-area: article;
  margin-left: 48px;
 }
 
-body.vintage.light #ejaugust_com #notebook-section {
+body.nostalgic.light #ejaugust_com #notebook-section {
  color: black;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>header {
+body.nostalgic #ejaugust_com>scroller->scroll-content>header {
  grid-area: banner;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>header>a {
+body.nostalgic #ejaugust_com>scroller->scroll-content>header>a {
  text-decoration: none;
  padding-left: 48px;
  display: block;
  color: inherit;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>header h1>img {
+body.nostalgic #ejaugust_com>scroller->scroll-content>header h1>img {
  display: none;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>header h1::before {
+body.nostalgic #ejaugust_com>scroller->scroll-content>header h1::before {
  content: "EJ's Notebook";
  display: block;
  font-weight: 900;
@@ -462,7 +462,7 @@ body.vintage #ejaugust_com>scroller->scroll-content>header h1::before {
  font-size: 32px;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>header h1::after {
+body.nostalgic #ejaugust_com>scroller->scroll-content>header h1::after {
  content: "A perfectly hashed blog";
  display: block;
  font-size: 16px;
@@ -470,11 +470,11 @@ body.vintage #ejaugust_com>scroller->scroll-content>header h1::after {
  color: yellowgreen;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>header h1>img {
+body.nostalgic #ejaugust_com>scroller->scroll-content>header h1>img {
  display: none;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>footer {
+body.nostalgic #ejaugust_com>scroller->scroll-content>footer {
  grid-area: nav;
  height: 100%;
  text-align: center;
@@ -484,13 +484,13 @@ body.vintage #ejaugust_com>scroller->scroll-content>footer {
  position: relative;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>footer::before {
+body.nostalgic #ejaugust_com>scroller->scroll-content>footer::before {
  content: "";
  height: 120px;
  background: var(--ejaugust-com--ramp-png);
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>footer::after {
+body.nostalgic #ejaugust_com>scroller->scroll-content>footer::after {
  content: "";
  position: relative;
  right: 0;
@@ -503,33 +503,33 @@ body.vintage #ejaugust_com>scroller->scroll-content>footer::after {
  pointer-events: none;
 }
 
-body.vintage.light #ejaugust_com footer {
+body.nostalgic.light #ejaugust_com footer {
  background-color: #cfdfff;
 }
 
-body.vintage.dark #ejaugust_com footer {
+body.nostalgic.dark #ejaugust_com footer {
  background-color: darkslategray;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>footer :is(svg, pre) {
+body.nostalgic #ejaugust_com>scroller->scroll-content>footer :is(svg, pre) {
  display: none;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>footer a::before {
+body.nostalgic #ejaugust_com>scroller->scroll-content>footer a::before {
  content: attr(title);
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>footer a::after {
+body.nostalgic #ejaugust_com>scroller->scroll-content>footer a::after {
  content: unset;
 }
 
-body.vintage #ejaugust_com>scroller->scroll-content>footer section {
+body.nostalgic #ejaugust_com>scroller->scroll-content>footer section {
  display: flex;
  flex-flow: column nowrap;
  gap: 6px;
 }
 
-body.vintage #ejaugust_com {
+body.nostalgic #ejaugust_com {
  --spacing: 10px;
  --max-width: 640px;
  font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -537,41 +537,41 @@ body.vintage #ejaugust_com {
  -webkit-font-smoothing: none;
 }
 
-body.vintage #ejaugust_com :is(h1, h2, h3, h4, h5, h6, #note-title) {
+body.nostalgic #ejaugust_com :is(h1, h2, h3, h4, h5, h6, #note-title) {
  font-weight: 600;
  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-body.vintage #ejaugust_com>scroller- {
+body.nostalgic #ejaugust_com>scroller- {
  --outer-pad: calc((100vw - var(--scrollbar-width) - var(--rounded-width)) / 2);
  --rounded-width: calc(min(calc(round(down, 100vw - var(--scrollbar-width), var(--spacing)) - (2 * var(--spacing))), var(--max-width)) - 4px);
 }
 
-body.vintage #ejaugust_com #notebook-section::after {
+body.nostalgic #ejaugust_com #notebook-section::after {
  background-position: bottom calc(var(--scaled-pixel) * 3) right calc(var(--scaled-pixel) * 3);
 }
 
-body.vintage #ejaugust_com {
+body.nostalgic #ejaugust_com {
  background-color: white;
 }
 
-body.vintage.dark #ejaugust_com {
+body.nostalgic.dark #ejaugust_com {
  background-color: black;
 }
 
-body.vintage #ejaugust_com #footer-top {
+body.nostalgic #ejaugust_com #footer-top {
  position: absolute;
  bottom: 12px;
  width: 100%;
 }
 
-body.vintage #ejaugust_com #footer-home {
+body.nostalgic #ejaugust_com #footer-home {
  padding-top: 6px;
 }
 
 @media (width < 500px) {
 
- body.vintage #ejaugust_com>scroller->scroll-content {
+ body.nostalgic #ejaugust_com>scroller->scroll-content {
   grid-template:
    "banner" 128px
    "article" minmax(calc(var(--app-height) - 160px), auto)
@@ -582,31 +582,31 @@ body.vintage #ejaugust_com #footer-home {
   font-size: inherit;
  }
 
- body.vintage #ejaugust_com #notebook-section {
+ body.nostalgic #ejaugust_com #notebook-section {
   margin-left: 12px;
  }
 
- body.vintage #ejaugust_com>scroller->scroll-content>footer {
+ body.nostalgic #ejaugust_com>scroller->scroll-content>footer {
   flex-flow: row wrap;
   justify-content: center;
  }
 
- body.vintage #ejaugust_com>scroller->scroll-content>footer>section {
+ body.nostalgic #ejaugust_com>scroller->scroll-content>footer>section {
   display: contents;
  }
 
- body.vintage #ejaugust_com>scroller->scroll-content>footer::before,
- body.vintage #ejaugust_com>scroller->scroll-content>footer::after {
+ body.nostalgic #ejaugust_com>scroller->scroll-content>footer::before,
+ body.nostalgic #ejaugust_com>scroller->scroll-content>footer::after {
   content: unset;
  }
 
- body.vintage #ejaugust_com #footer-top {
+ body.nostalgic #ejaugust_com #footer-top {
   position: static;
  }
 
- body.vintage #ejaugust_com #footer-home {
+ body.nostalgic #ejaugust_com #footer-home {
   padding-top: unset;
  }
 }
 
-` + EJAugustSections["part.css"]
+` + EJAugustSections["domain.css"]

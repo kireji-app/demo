@@ -1,1 +1,1 @@
-return `https://${EJAugust.host}${EJAugustHome.canonicalPathname}`
+return `https://${EJAugust.hostname}${EJAugustHome.canonicalPathname}`

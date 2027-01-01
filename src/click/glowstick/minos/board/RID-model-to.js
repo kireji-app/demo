@@ -14,8 +14,8 @@ for (const tileIndex of tileIndices) {
   if (tile.y >= 0 && tile.x >= 0 && tile.x < MinosBoard.width && tile.y < MinosBoard.width) {
    const tileIndex = BigInt((tile.y * MinosBoard.width) + tile.x)
    resultRID |= 1n << tileIndex
-  } else warn(__error(`tile coordinates must be a non-negative integers smaller than the board's width and height`))
- } else warn(__error(`tile indices must be numbers (found ${typeof tileIndex})`))
+  } else throw __error(`tile coordinates must be a non-negative integers smaller than the board's width and height`)
+ } else throw __error(`tile indices must be numbers (found ${typeof tileIndex})`)
 }
 
 if (resultRID >= MinosBoard.cardinality || resultRID < 0n)

@@ -1,1 +1,0 @@
-return `/${thisNote.subdomain}`

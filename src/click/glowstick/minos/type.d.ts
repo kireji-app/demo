@@ -1,14 +1,14 @@
 declare interface IMinosGame
  extends IApp<IGlowstickGame, IPartAny> {
 
- // Subparts.
+ // Subdomains.
  readonly board: IMinosGameBoard
  readonly bomb: IMinosGameBomb
  readonly modal: IMinosGameModal
  readonly minoes: IMinosGameMinoes
  readonly score: IMinosGameScore
 
- // Components.
+ // Parts.
  /** Checks to see if the game's current state has met any of the scoring, winning or losing conditions. */
  readonly checkState(): void
  /** Prevents user interaction with the game until `unlock()` is called. */
@@ -20,7 +20,7 @@ declare interface IMinosGame
  /** Whether or not the Minos game is allowing interaction. */
  readonly locked: boolean
 
- /** Once installed, the collection of archived mino primitives representing user-placeable game minoes. */
+ /** The collection of archived mino primitives representing all varieties of user-placeable polyominoes. */
  readonly primitives?: IMinosGamePrimitives
 }
 
@@ -29,7 +29,7 @@ type MinosGame = T
 
 declare interface IMinosGamePrimitive {
 
- // Components.
+ // Parts.
  /** The width of the bounding box of the mino. */
  readonly width: number
  /** The height of the bounding box of the mino. */

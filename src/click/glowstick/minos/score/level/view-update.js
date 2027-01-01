@@ -1,1 +1,1 @@
-Q("#level").innerHTML = MinosLevel["part.html"]
+Q("#level").innerHTML = MinosLevel["domain.html"]

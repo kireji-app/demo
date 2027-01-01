@@ -1,0 +1,6 @@
+{
+ "fov": 52,
+ "pixelRatio": 0.5,
+ "enableMSAA": true,
+ "smoothCanvas": false
+}

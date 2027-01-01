@@ -2,7 +2,7 @@ declare interface IMinosGameScoreTrophies
  extends IMix<IMinosGameScore, IMinosGameTrophyCategory>,
  IWebView {
 
- // Subparts.
+ // Subdomains.
  readonly basic: IMinosGameTrophyCategory
  readonly points: IMinosGameTrophyCategory
  readonly createA: IMinosGameTrophyCategory
@@ -12,7 +12,7 @@ declare interface IMinosGameScoreTrophies
  readonly shop: IMinosGameTrophyShopCategory
  readonly level: IMinosGameTrophyCategory
 
- // Components.
+ // Parts.
  /** Scans the trophies to determine which ones have been completed. This does not evaluate the trophy win conditions for all cases. */
  readonly recompute(): void
  /** *Client-only*
@@ -42,7 +42,7 @@ declare interface IMinosGameTrophyCategory
 declare interface IMinosGameTrophy
  extends IPart<IMinosGameTrophyCategory, null> {
 
- // Components.
+ // Parts.
  /** Returns true if the trophy has been earned. */
  readonly isEarned: boolean
  /** The description of the trophy as it appears to the player. */

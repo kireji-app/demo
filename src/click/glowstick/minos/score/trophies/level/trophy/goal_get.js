@@ -1,1 +1,0 @@
-return thisMinosLevelTrophy.isAbstract ? undefined : +thisMinosLevelTrophy.subdomain

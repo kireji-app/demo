@@ -1,7 +1,7 @@
 declare interface IMinosGameTrophyShopCategory
  extends IMinosGameTrophyCategory {
 
- // Subparts.
+ // Subdomains.
  readonly armsDealer: IMinosGameBooleanTrophy
  readonly buyABomb: IMinosGameBooleanTrophy
  readonly buyAMino: IMinosGameBooleanTrophy

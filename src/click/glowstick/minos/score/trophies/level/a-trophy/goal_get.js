@@ -1,0 +1,1 @@
+return thisMinosLevelTrophy.label.startsWith("a-") ? undefined : +thisMinosLevelTrophy.label

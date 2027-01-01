@@ -1,7 +1,7 @@
 declare interface IClick
  extends IMix<IClickApp, IGlowstickGame> {
 
- // Subparts.
+ // Subdomains.
  readonly glowstick: IGlowstickGame
 }
 

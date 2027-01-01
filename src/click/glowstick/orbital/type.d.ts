@@ -1,7 +1,7 @@
 declare interface IOrbitalGame
  extends IGLTFGame<IGlowstickGame> {
 
- // Subparts.
+ // Subdomains.
  readonly soundtrack: IOrbitalSoundtrack
 }
 

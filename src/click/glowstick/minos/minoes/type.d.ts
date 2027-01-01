@@ -2,8 +2,8 @@ declare interface IMinosGameMinoes
  extends IMix<IMinosGame, IMinosGameMino>,
  IWebView {
 
- // Subparts.
- readonly mino: IMinosGameMino
+ // Subdomains.
+ readonly aMino: IMinosGameMino
  readonly mino0: IMinosGameMino
  readonly mino1: IMinosGameMino
  readonly mino2: IMinosGameMino

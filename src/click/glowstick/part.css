@@ -77,7 +77,7 @@ body.dark #glowstick_click thumbstick- {
  pointer-events: none;
 }
 
-body.vintage #glowstick_click world- {
+body.nostalgic #glowstick_click world- {
  transform: translate(calc(var(--d1px) * (round(down, var(--x)) - 50)), calc(var(--d1px) * (round(down, var(--z)) - 50))) scale(var(--design-scale));
 }
 

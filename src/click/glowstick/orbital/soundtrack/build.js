@@ -1,4 +1,8 @@
 define(OrbitalSoundtrack, {
+ bpm: {
+  value: 55,
+  configurable: true
+ },
  reverbIn: {
   value: null,
   writable: true
@@ -16,8 +20,8 @@ define(OrbitalSoundtrack, {
   writable: true
  },
  beatLength: {
-  resolve() {
-   return 60 / this.manifest.bpm
+  lazy() {
+   return 60 / this.bpm
   }
  },
  ambienceGain: {

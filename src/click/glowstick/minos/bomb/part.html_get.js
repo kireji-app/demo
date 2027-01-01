@@ -1,1 +1,1 @@
-return MinosBombLayer.arm["part.html"]
+return MinosBombLayer.arm["domain.html"]

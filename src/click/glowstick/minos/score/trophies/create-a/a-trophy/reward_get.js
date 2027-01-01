@@ -1,0 +1,1 @@
+return thisMinosShapeTrophy.label * 200
